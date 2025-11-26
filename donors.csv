@@ -1,0 +1,101 @@
+donor_id,name,area,latitude,longitude,food_types_common,avg_daily_surplus_kg,typical_donation_time,contact_person,phone
+D001,Donor Place 1,Pimpri,18.55874801,73.8035942,"bakery, sandwiches, salads",19,9-11 PM,Person 1,9942030694
+D002,Donor Place 2,Viman Nagar,18.45988371,73.96489205,"salads, wraps, paratha",19,8-10 PM,Person 2,9302581126
+D003,Donor Place 3,Hinjewadi,18.49868374,73.96913718,"pasta, rice, noodles",9,9-11 PM,Person 3,9275353898
+D004,Donor Place 4,Alandi Road,18.62691755,73.90321051,"noodles, biryani, dal",18,9-11 PM,Person 4,9769942143
+D005,Donor Place 5,Shivajinagar,18.64215276,73.85124569,"khichdi, fried rice, rice",3,12-2 PM,Person 5,9340342411
+D006,Donor Place 6,Wakad,18.52082092,73.85691411,"fried rice, dal, noodles",18,10-11 AM,Person 6,9945022684
+D007,Donor Place 7,Chinchwad,18.52344203,73.9116941,"pasta, khichdi, soups",18,1-3 PM,Person 7,9120697406
+D008,Donor Place 8,Shivajinagar,18.48398569,73.84503971,"biryani, roti-sabzi, pasta",16,7-9 PM,Person 8,9248595479
+D009,Donor Place 9,Katraj,18.62298906,73.95356522,"pulao, roti-sabzi, paratha",6,1-3 PM,Person 9,9734602061
+D010,Donor Place 10,Bibvewadi,18.47523517,73.9420314,"bakery, rice, wraps",11,10-11 AM,Person 10,9150188427
+D011,Donor Place 11,Viman Nagar,18.58777908,73.80279003,"biryani, noodles, salads",12,1-3 PM,Person 11,9481107493
+D012,Donor Place 12,Shivajinagar,18.48486132,73.9281008,"noodles, dal, rice",7,8-10 PM,Person 12,9198804758
+D013,Donor Place 13,Hinjewadi,18.63890912,73.78412373,"khichdi, veg thali, salads",13,1-3 PM,Person 13,9905543468
+D014,Donor Place 14,Fatima Nagar,18.46368145,73.83440474,"fried rice, salads, sandwiches",8,12-2 PM,Person 14,9480871463
+D015,Donor Place 15,Karve Nagar,18.59787373,73.82364816,"veg thali, salads, dal",6,12-2 PM,Person 15,9354644333
+D016,Donor Place 16,Shivajinagar,18.53243656,73.78385846,"noodles, paratha, fried rice",15,12-2 PM,Person 16,9517129487
+D017,Donor Place 17,Baner,18.63258633,73.94586053,"sandwiches, rice, khichdi",13,7-9 PM,Person 17,9522751617
+D018,Donor Place 18,Bibvewadi,18.55403392,73.91077475,"salads, rice, sandwiches",9,12-2 PM,Person 18,9200596268
+D019,Donor Place 19,Wakad,18.63311396,73.84248788,"sandwiches, salads, pasta",18,10-11 AM,Person 19,9531450526
+D020,Donor Place 20,Viman Nagar,18.58989759,73.94936159,"paratha, noodles, pasta",10,1-3 PM,Person 20,9987661135
+D021,Donor Place 21,Viman Nagar,18.45832042,73.87296683,"dal, salads, fried rice",5,12-2 PM,Person 21,9726792563
+D022,Donor Place 22,Hadapsar,18.50903063,73.91937927,"pasta, biryani, fried rice",14,12-2 PM,Person 22,9681466047
+D023,Donor Place 23,Bibvewadi,18.62837035,73.9545482,"roti-sabzi, khichdi, veg thali",17,1-3 PM,Person 23,9908718277
+D024,Donor Place 24,Camp,18.49008377,73.97886722,"pulao, wraps, noodles",11,10-11 AM,Person 24,9572324907
+D025,Donor Place 25,Wakad,18.63329326,73.86688329,"biryani, roti-sabzi, dal",6,1-3 PM,Person 25,9784097102
+D026,Donor Place 26,Katraj,18.53846049,73.80075692,"soups, sandwiches, pasta",12,1-3 PM,Person 26,9187091956
+D027,Donor Place 27,Karve Nagar,18.54644637,73.94969267,"khichdi, fried rice, dal",6,10-11 AM,Person 27,9880791439
+D028,Donor Place 28,Shivajinagar,18.6242415,73.82816906,"sandwiches, noodles, pulao",7,12-2 PM,Person 28,9617963830
+D029,Donor Place 29,Wakad,18.53171085,73.80983856,"khichdi, noodles, veg thali",15,10-11 AM,Person 29,9635231316
+D030,Donor Place 30,Hinjewadi,18.51503724,73.93344761,"wraps, roti-sabzi, fried rice",4,7-9 PM,Person 30,9125225422
+D031,Donor Place 31,Hinjewadi,18.60135005,73.82523927,"roti-sabzi, dal, rice",15,12-2 PM,Person 31,9119501269
+D032,Donor Place 32,Pimpri,18.45998192,73.93464506,"khichdi, bakery, pasta",11,10-11 AM,Person 32,9244899891
+D033,Donor Place 33,Shivajinagar,18.45087993,73.77727141,"veg thali, sandwiches, dal",16,7-9 PM,Person 33,9359377774
+D034,Donor Place 34,Deccan,18.54539551,73.75897704,"bakery, noodles, pasta",11,9-11 PM,Person 34,9933249756
+D035,Donor Place 35,Aundh,18.48911339,73.82417472,"fried rice, salads, paratha",14,12-2 PM,Person 35,9870551985
+D036,Donor Place 36,Baner,18.47919612,73.88958991,"wraps, paratha, noodles",5,12-2 PM,Person 36,9315707596
+D037,Donor Place 37,Swargate,18.49619943,73.96290422,"biryani, roti-sabzi, rice",11,10-11 AM,Person 37,9903363011
+D038,Donor Place 38,Camp,18.48367403,73.76149939,"dal, soups, biryani",12,8-10 PM,Person 38,9144511359
+D039,Donor Place 39,Hadapsar,18.53087295,73.86474582,"salads, noodles, sandwiches",4,8-10 PM,Person 39,9323094854
+D040,Donor Place 40,Deccan,18.59730752,73.79309693,"biryani, wraps, paratha",19,8-10 PM,Person 40,9909323094
+D041,Donor Place 41,Bibvewadi,18.5017813,73.8056584,"dal, pulao, sandwiches",15,10-11 AM,Person 41,9573519880
+D042,Donor Place 42,Pimpri,18.49923118,73.82012853,"biryani, soups, roti-sabzi",10,10-11 AM,Person 42,9269061391
+D043,Donor Place 43,Hinjewadi,18.50608041,73.8597578,"soups, sandwiches, roti-sabzi",17,12-2 PM,Person 43,9575458476
+D044,Donor Place 44,Wakad,18.48349952,73.91444815,"biryani, fried rice, pasta",19,7-9 PM,Person 44,9270500754
+D045,Donor Place 45,Fatima Nagar,18.57134915,73.84554737,"pasta, bakery, biryani",15,9-11 PM,Person 45,9184550783
+D046,Donor Place 46,Wakad,18.4856567,73.94018754,"veg thali, rice, paratha",19,9-11 PM,Person 46,9412968162
+D047,Donor Place 47,Aundh,18.496194,73.94439861,"veg thali, soups, salads",17,1-3 PM,Person 47,9732834355
+D048,Donor Place 48,Koregaon Park,18.58512728,73.83458422,"roti-sabzi, fried rice, salads",8,10-11 AM,Person 48,9452562664
+D049,Donor Place 49,Wakad,18.57160608,73.8135702,"sandwiches, soups, roti-sabzi",14,9-11 PM,Person 49,9974952775
+D050,Donor Place 50,Camp,18.52086225,73.77198697,"veg thali, pulao, paratha",3,7-9 PM,Person 50,9510558946
+D051,Donor Place 51,Kondhwa,18.59393002,73.95900763,"paratha, wraps, dal",13,12-2 PM,Person 51,9872653084
+D052,Donor Place 52,Koregaon Park,18.55757318,73.92999979,"roti-sabzi, noodles, salads",15,12-2 PM,Person 52,9513929191
+D053,Donor Place 53,Hadapsar,18.46411794,73.90141464,"noodles, salads, roti-sabzi",16,9-11 PM,Person 53,9907871744
+D054,Donor Place 54,Camp,18.4757616,73.8903982,"biryani, fried rice, noodles",10,7-9 PM,Person 54,9473444726
+D055,Donor Place 55,Swargate,18.57098957,73.93251242,"wraps, paratha, soups",17,1-3 PM,Person 55,9367716677
+D056,Donor Place 56,Hadapsar,18.55115693,73.77559959,"khichdi, fried rice, biryani",10,7-9 PM,Person 56,9946015520
+D057,Donor Place 57,Magarpatta,18.5171134,73.87369554,"fried rice, salads, bakery",5,8-10 PM,Person 57,9401656113
+D058,Donor Place 58,Hinjewadi,18.5913924,73.88855633,"pulao, salads, wraps",16,12-2 PM,Person 58,9880783311
+D059,Donor Place 59,Chinchwad,18.50905804,73.85974403,"pulao, bakery, sandwiches",12,8-10 PM,Person 59,9821039608
+D060,Donor Place 60,Pimpri,18.49608002,73.79450822,"bakery, khichdi, salads",14,9-11 PM,Person 60,9856420541
+D061,Donor Place 61,Kothrud,18.4511006,73.87534464,"khichdi, biryani, sandwiches",13,7-9 PM,Person 61,9118172032
+D062,Donor Place 62,Koregaon Park,18.46150691,73.96289645,"soups, wraps, sandwiches",10,12-2 PM,Person 62,9844491099
+D063,Donor Place 63,Hinjewadi,18.60442936,73.93085103,"salads, dal, roti-sabzi",8,9-11 PM,Person 63,9640839046
+D064,Donor Place 64,Kharadi,18.51439689,73.89716437,"pulao, soups, khichdi",4,1-3 PM,Person 64,9389092147
+D065,Donor Place 65,Kharadi,18.49968186,73.90249878,"veg thali, bakery, noodles",7,10-11 AM,Person 65,9248362064
+D066,Donor Place 66,Koregaon Park,18.45402877,73.77062788,"noodles, bakery, pasta",11,8-10 PM,Person 66,9412261919
+D067,Donor Place 67,Bibvewadi,18.51725227,73.91565855,"pasta, noodles, pulao",13,1-3 PM,Person 67,9101488378
+D068,Donor Place 68,Alandi Road,18.5834891,73.92554986,"veg thali, pulao, wraps",18,1-3 PM,Person 68,9567120133
+D069,Donor Place 69,Karve Nagar,18.57886112,73.84999724,"soups, veg thali, bakery",18,7-9 PM,Person 69,9127658897
+D070,Donor Place 70,Hinjewadi,18.60315952,73.86539046,"fried rice, sandwiches, roti-sabzi",15,9-11 PM,Person 70,9464090643
+D071,Donor Place 71,Hadapsar,18.50499435,73.94337849,"sandwiches, soups, roti-sabzi",9,10-11 AM,Person 71,9887841331
+D072,Donor Place 72,Viman Nagar,18.48289087,73.94276263,"pulao, noodles, rice",13,1-3 PM,Person 72,9675198202
+D073,Donor Place 73,Aundh,18.64381826,73.89805425,"soups, wraps, rice",13,9-11 PM,Person 73,9346146737
+D074,Donor Place 74,Swargate,18.61323158,73.76776517,"noodles, rice, veg thali",16,8-10 PM,Person 74,9801980985
+D075,Donor Place 75,Aundh,18.56879805,73.83971967,"roti-sabzi, salads, wraps",5,7-9 PM,Person 75,9641592459
+D076,Donor Place 76,Wakad,18.6455958,73.93956257,"soups, rice, paratha",7,7-9 PM,Person 76,9505258856
+D077,Donor Place 77,Hadapsar,18.51816015,73.78659544,"pasta, rice, roti-sabzi",8,1-3 PM,Person 77,9787534422
+D078,Donor Place 78,Katraj,18.48356288,73.75769446,"salads, soups, roti-sabzi",8,12-2 PM,Person 78,9470035762
+D079,Donor Place 79,Viman Nagar,18.5672853,73.75549146,"pasta, rice, bakery",17,8-10 PM,Person 79,9936908894
+D080,Donor Place 80,Kondhwa,18.49974416,73.77647403,"rice, veg thali, sandwiches",4,7-9 PM,Person 80,9685763599
+D081,Donor Place 81,Hadapsar,18.5852984,73.81665766,"soups, pasta, paratha",6,7-9 PM,Person 81,9847835027
+D082,Donor Place 82,Kondhwa,18.62418864,73.80077769,"pulao, biryani, rice",3,10-11 AM,Person 82,9880850596
+D083,Donor Place 83,Katraj,18.55597509,73.91835937,"wraps, khichdi, biryani",4,12-2 PM,Person 83,9657015084
+D084,Donor Place 84,Wakad,18.45892865,73.90623271,"pulao, noodles, roti-sabzi",4,12-2 PM,Person 84,9565666885
+D085,Donor Place 85,Chinchwad,18.6051767,73.94651988,"paratha, roti-sabzi, wraps",15,1-3 PM,Person 85,9407065050
+D086,Donor Place 86,Aundh,18.53930585,73.90216528,"biryani, salads, bakery",5,12-2 PM,Person 86,9655013677
+D087,Donor Place 87,Hinjewadi,18.62996227,73.92120669,"pasta, soups, sandwiches",8,9-11 PM,Person 87,9636206752
+D088,Donor Place 88,Karve Nagar,18.62581832,73.8213783,"dal, paratha, sandwiches",4,12-2 PM,Person 88,9622384663
+D089,Donor Place 89,Viman Nagar,18.60554004,73.90542186,"wraps, roti-sabzi, sandwiches",7,7-9 PM,Person 89,9410980395
+D090,Donor Place 90,Fatima Nagar,18.58938003,73.78742856,"biryani, khichdi, wraps",16,12-2 PM,Person 90,9237264530
+D091,Donor Place 91,Katraj,18.46277946,73.97576169,"roti-sabzi, biryani, sandwiches",12,7-9 PM,Person 91,9377822702
+D092,Donor Place 92,Camp,18.57860299,73.77791256,"fried rice, noodles, dal",13,8-10 PM,Person 92,9572714706
+D093,Donor Place 93,Viman Nagar,18.62079225,73.94639752,"dal, rice, noodles",3,12-2 PM,Person 93,9947531705
+D094,Donor Place 94,Camp,18.52276916,73.91701057,"biryani, dal, rice",14,8-10 PM,Person 94,9154356874
+D095,Donor Place 95,Wakad,18.46585699,73.86655842,"rice, bakery, salads",10,9-11 PM,Person 95,9290591185
+D096,Donor Place 96,Magarpatta,18.49533492,73.76291947,"pulao, salads, khichdi",4,7-9 PM,Person 96,9437187415
+D097,Donor Place 97,Deccan,18.52830189,73.79057417,"wraps, khichdi, biryani",11,9-11 PM,Person 97,9519638943
+D098,Donor Place 98,Swargate,18.52160694,73.84748633,"paratha, khichdi, noodles",8,10-11 AM,Person 98,9602770602
+D099,Donor Place 99,Bibvewadi,18.61116711,73.97023665,"khichdi, pasta, dal",15,8-10 PM,Person 99,9597657998
+D100,Donor Place 100,Kondhwa,18.55185815,73.79294024,"sandwiches, soups, pulao",8,1-3 PM,Person 100,9318791456
